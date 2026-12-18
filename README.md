@@ -18,7 +18,7 @@
 
 ---
 
-## 💙 Sobre mim
+## Sobre mim
 
 - 🎓 Estudante do **IF Sul de Minas — Campus Machado (MG)**
 - 🌱 Aprendendo desenvolvimento web e explorando o mundo da programação
