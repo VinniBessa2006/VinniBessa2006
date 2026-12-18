@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0047FF,100:00D4FF&height=220&section=header&text=Vinicius%20Bessa&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20%E2%80%A2%20Dev%20em%20constru%C3%A7%C3%A3o&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0047FF,100:00D4FF&height=220&section=header&text=Vinicius%20Bessa&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Estudante%20%E2%80%A2%20Dev%20em%20constru%C3%A7%C3%A3o&descAlignY=55&descSize=18" />
 </p>
 
 <!-- Frase digitando -->
